@@ -1,0 +1,1 @@
+Welcome, this page shows the steps to create a metadata dictionary that contains all the relationships.
