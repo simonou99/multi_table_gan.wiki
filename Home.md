@@ -1,3 +1,3 @@
-Welcome, this is the documentation page for the proposed multi-table synthetic data GAN method.
+Welcome, this is the documentation page for the proposed multi-table synthetic data GAN methodology.
 
-(TOC and links are work-in-progress....)
+(TOC is work-in-progress....)
