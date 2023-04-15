@@ -1,6 +1,6 @@
 Welcome, this page shows the steps to load the data collection into the prototype notebook.  
 
-# Loading the Data Collection with Function
+# Load with Function
 
 Use the `load_data_collection()` to load all the files:
 
@@ -20,4 +20,8 @@ After loading the files, the output dictionary should have structure similar to 
 }
 ```
 
+# Manual Data Loading  
+If you somehow don't like using the function, you can load the data files into a similar dictionary as long as they have the same structure as the output dictionary shown in the previous step.  
+
+---
 Continues on the 'Load Metadata and Relationships' page.
