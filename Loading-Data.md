@@ -1,4 +1,3 @@
-# Loading Data  
 Welcome, this page shows the steps to load the data collection into the prototype notebook.  
 
 # Loading the Data Collection with Function
