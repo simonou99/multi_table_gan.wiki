@@ -1,4 +1,3 @@
-# Getting Started  
 Welcome, this page shows the prerequisites of the prototype of the proposed methodology.
 
 # Packages  
