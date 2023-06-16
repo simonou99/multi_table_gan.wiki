@@ -1,3 +1,2 @@
-Welcome, this is the documentation page for the proposed multi-table synthetic data GAN methodology.
-
-(TOC work in progress....)
+**(SCRAPPED)**  
+Use the [`main_prototype.ipynb`](https://github.com/simonou99/multi_table_gan/blob/main/main_prototype.ipynb) for documentations instead.
